@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "cd0a13c4eae81211ad3d33b3",
+  "owner": "xnrpndtpw",
+  "repo": "page-3365eb62f65471b746791361",
+  "title": "光阴在前",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3365eb62f65471b746791361",
+      "a": "光阴在前",
+      "b": "2027官方最新地址导航",
+      "entity": "光阴在前",
+      "brand": "光阴在前",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "75e5be96e2c4f1370924b468103c498c46b2b2e8fe4fef2b58da021b722db355",
+      "content": {
+        "primary_entity": "光阴在前",
+        "keyword1": "光阴在前",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选客户端，导入订阅配置后即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "从套餐对比到订阅配置，按步骤完成即可进入日常使用。",
+          "AI_CLOSING_TITLE": "选好套餐，连上光阴在前",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置和套餐对比提供简洁实际的接入指引。基础版每月 100GB、3 台设备，旗舰版每月 300GB、5 台设备，团队版每月 1000GB、20 台设备。按 Windows、macOS、Android、iOS 等不同系统匹配客户端，填入订阅链接即可完成配置。",
+          "AI_FEATURES_INTRO": "从流量、设备数到线路等级，三项特点对应不同使用强度。",
+          "AI_FEATURES_TITLE": "套餐选购要点",
+          "AI_FEATURE_TEXT_1": "100GB、300GB、1000GB 三档流量，对应轻度浏览、日常多设备与团队共享。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备数量对号入座。",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TEXT_3": "月付适合短期尝试，年付基础版 ¥150/年、旗舰版 ¥350/年更划算。",
+          "AI_FEATURE_TITLE_3": "月付与年付周期",
+          "AI_GUIDE_INTRO": "先定套餐，再看设备适配，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成接入",
+          "AI_HERO_INTRO": "光阴在前面向需要稳定访问海外服务的用户，提供基础版、旗舰版与团队版三档订阅。按流量与设备数量选择合适套餐，再依据所用系统安装对应客户端并导入订阅，即可开始日常使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选对订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "年付基础版折合 ¥150/年",
+          "AI_HIGHLIGHT_3": "多系统客户端分别适配",
+          "AI_PLANS_INTRO": "基础版每月 100GB 供 3 台设备，旗舰版每月 300GB 供 5 台设备并含 IPLC 专线，团队版每月 1000GB 供 20 台设备，年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按每月流量需求与同时在线的设备数量，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_2": "对照所用设备系统查看适配要求，确认客户端版本与网络环境满足基本条件。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "依照对应客户端的配置文档导入订阅链接，保存后连接节点开始使用。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "光阴在前订阅选择",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。按同时在线数量计算，若家中手机、平板与电脑一起连，选旗舰版或团队版会更稳妥。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。按日常浏览与流媒体用量选即可，重度使用者或多人共享推荐旗舰版以上。",
+          "AI_FAQ_ANSWER_3": "年付价格基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相比月付更合适，长期使用建议直接选年付。",
+          "AI_FAQ_ANSWER_4": "旗舰版含 IPLC 专线游戏加速优化，日常浏览与视频选择基础版即可；若有实时对战或低延迟需求，优先考虑旗舰版。",
+          "AI_FAQ_ANSWER_5": "不同客户端的订阅导入方式各有差异，请参照所用客户端的说明操作。遇到配置问题时，旗舰版与团队版分别提供优先工单和专属客户经理支持。",
+          "AI_FAQ_INTRO": "套餐档位、设备数量与订阅周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "每月流量额度怎么选更合适？",
+          "AI_FAQ_QUESTION_3": "年付与月付有什么区别？",
+          "AI_FAQ_QUESTION_4": "旗舰版的游戏加速适合哪些场景？",
+          "AI_FAQ_QUESTION_5": "订阅导入和配置问题如何获得支持？",
+          "AI_FAQ_TITLE": "订阅与套餐答疑"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "90thxe.cn",
+    "host": "90thxe.cn"
+  },
+  "file_hashes": {
+    "index.html": "0f5880d4461a894df9c62327ba731a6938199d3c367e07f3558bd8c095af6660",
+    "sitemap.xml": "b48af18d66a850684b99673240fa5b6788584391a420f857ac1e207c1e1d1ff8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "260072ebc20c44fdfa5db1b42c9def6e61865afd3f7b174a600ed1bc192b8f79",
+    "robots.txt": "8a0933179fa87d068bccd03bf5210f5c95b50beba2b8ba8aea2fed547e5f927b",
+    "65157346f5efdee7247dc1c585d7a229.txt": "8b254c940a7e274b74d8c33b85f255a0409fb90a672c5ba7115acaac72ac869b"
+  },
+  "revision": "6d8c5bf81e1ad85ba7f2ff0ee834dad36a4f58b5aeff0738bf67604053ccc1c9"
+}
